@@ -570,6 +570,40 @@ _
 _
 $Oremus
 V. Concede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere: et gloriosa beatae Mariae semper Virginis intercessione, a praesenti liberari tristitia, et aeterna perfrui laetitia. Per Christum Dominum nostrum. * Amen.
+_
+&nonbreakingspace
+_
+!Temporis
+!Tempore adventus:
+V. Ángelus Dómini nuntiavit Maríæ:
+R. Et concepit de Spiritu Sancto.
+_
+&nonbreakingspace
+_
+$Oremus
+r. Grátiam tuam, quæsumus, Dómine, méntibus nostris infúnde ; ut qui, Ángelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus, per passiónem eius et crucem, ad resurrectiónis glóriam perducámur. Per eúndem Christum Dóminum nostrum. * Amen.
+_
+&nonbreakingspace
+_
+!Tempore Nativitatis:
+V. Post partum, Virgo, inviolata permansisti,
+R. Dei Génetrix, intercede pro nobis.
+_
+&nonbreakingspace
+_
+$Oremus
+V. Deus, qui salutis æternæ, beatæ Maríæ virginitate fecunda, humano generi præmia præstitisti : tribue, quæsumus ; ut ipsam pro nobis intercedere sentiamus, per quam meruimus Filium tuum auctorem vitæ suscipere. Qui tecum vivit et regnat in sæcula sæculorum. * Amen.
+_
+&nonbreakingspace
+_
+!Tempore paschali:
+V. Gaude et lætare, Virgo María, allelúia.
+R. Quia surrexit Dóminus vere, allelúia.
+_
+&nonbreakingspace
+_
+$Oremus
+V. Deus, qui per resurrectionem Filii tui, Domini nostri Iesu Christi, mundum lætificare dignatus es : præsta, quæsumus : ut, per eius Genetricem Virginem Mariam, perpetuæ capiamus gaudia vitæ. Per eúndem Christum Dominum nostrum. * Amen.
 
 [LitanyOfStJoseph]
 #Litaniae Sancti Ioseph
@@ -1939,3 +1973,91 @@ _
 &nonbreakingspace
 _
 Largire, Domine, Ecclesiae tuae securam cum incolumitate libertatem; largire cunctis gentibus tranquillitatem ordinis; perfice, ut ab utroque terrae vertice una resonet vox: Sit laus divino Cordi, per quod nobis parta salus: ipsi gloria et honor in saecula. Amen.
+
+[BVMAntiphons]
+#Antiphons
+&nonbreakingspace
+r. Sancta María, Virgo vírginum, mater et fília Regis regum omnium, tuum nobis impende solatium, ut cælestis regni per te mereámur habere præmium, et cum electis Dei regnare in perpetuum.
+_
+&nonbreakingspace
+_
+r. Sancta María, piarum piissima, intercede pro nobis, sanctarum sanctissima, per te, Virgo, nostra sumat precamina qui pro nobis ex te natus regnat super æthera, ut sua caritate nostra deleantur peccamina.
+_
+&nonbreakingspace
+_
+r. O Gloriósa Dei Génetrix, Virgo semper María, quæ Dóminum ómnium meruísti portáre, et Regem Angelórum sola virgo lactáre, nostri, quæsumus pie memoráre et pro nobis semper Christum deprecáre, ut, tuis fulti patrocíniis, ad cæléstia regna mereámur perveníre.
+_
+&nonbreakingspace
+_
+r. Sancta Dei Génetrix, quæ digne meruisti concipere quem totus orbis nequit comprehendere, tuo pio interventu culpa nostras ablue, ut redempti perennis sedem gloriæ per te valeamus scandere, ubi regnas cum eodem Fílio tuo sine tempore.
+_
+&nonbreakingspace
+_
+r. Sancta María, succúrre míseris, iuva pusillánimes, réfove flébiles, ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu, séntiant omnes tuum iuvámen, quicúmque célebrant tuam sanctam commemoratiónem.
+
+[Magníficat]
+#Magníficat
+&nonbreakingspace
+r. Magníficat ++ ánima mea Dóminum. Et exsultávit spíritus meus in Deo, salutári meo. Quia respéxit humilitátem ancíllæ suæ : ecce enim ex hoc beátam me dicent omnes generatiónes. Quia fecit mihi magna, qui pótens est : et sanctum Nómen eius. Et misericórdia eius, a progénie in progénies timéntibus eum.
+r. Fecit poténtiam in bráchio suo, dispérsit supérbos mente cordis sui. Depósuit poténtes de sede, et exaltávit húmiles. Esuriéntes implévit bonis, et dívites dimísit inánes. Suscépit Israël púerum suum, recordátus misericórdiæ suæ. Sicut locútus est ad patres nostros : Ábraham, et sémini eius in sæcula.
+_
+&nonbreakingspace
+_
+&Gloria
+_
+&nonbreakingspace
+_
+r. Sancta et immaculáta virginitas, quibus te laudibus efferam nescio : quia quem cœli capere non poterant, tuo gremio contulisti.
+_
+&nonbreakingspace
+_
+r. In æternum permanes Virgo.
+
+[AveMarisStella]
+#Ave Maris Stella
+r. Ave maris stella,
+Dei Mater alma,
+atque semper Virgo,
+felix caeli porta.
+_
+&nonbreakingspace
+_
+Sumens illud Ave
+Gabrielis ore,
+funda nos in pace,
+mutans Hevae nomen.
+_
+&nonbreakingspace
+_
+Solve vincula reis,
+profer lumen caecis
+mala nostra pelle,
+bona cuncta posce.
+_
+&nonbreakingspace
+_
+Monstra te esse matrem:
+sumat per te preces,
+qui pro nobis natus,
+tulit esse tuus.
+_
+&nonbreakingspace
+_
+Virgo singularis,
+inter omnes mitis,
+nos culpis solutos,
+mites fac et castos.
+_
+&nonbreakingspace
+_
+Vitam praesta puram,
+iter para tutum:
+ut videntes Iesum
+semper collaetemur.
+_
+&nonbreakingspace
+_
+Sit laus Deo Patri,
+summo Christo decus,
+Spiritui Sancto,
+tribus honor unus. Amen.

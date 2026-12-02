@@ -112,13 +112,14 @@ print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Nicene C
 print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Profession of the Tridentine Faith", ("PiusIVCreed"));
 print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Act of Consecration of the Human Race to the Sacred Heart of Jesus", ("ActOfConsecrationHumanRaceSacredHeartJesus"));
 
-#Antiphons to the Blessed Virgin
+
+print "<H2 ALIGN=CENTER id='H2_PrayersToTheBlessedVirginMary'><FONT COLOR=MAROON><B><I>Prayers to the Blessed Virgin Mary</I></B></FONT></H2>\n";
+print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Antiphons", ("BVMAntiphons"));
+print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Magníficat", ("Magníficat"));
+print_prayer($lang1, $devotion_sections1, $lang2, $devotion_sections2, "Ave Maris Stella", ("AveMarisStella"));
 #Prayers to the Blessed Virgin Mary
-#print "<H2 ALIGN=CENTER id='H2_PrayersToTheBlessedVirginMary'><FONT COLOR=MAROON><B><I>Prayers to the Blessed Virgin Mary</I></B></FONT></H2>\n";
 #Salve Regina | Hail Holy Queen
 #Memorare
-#Magnificat
-#Ave Maris Stella
 #Alma Redemptoris Mater | Nurturing Mother of the Redeemer
 #Ave Regina Caelorum
 #Inviolata | Inviolate

@@ -7,6 +7,8 @@ use utf8;
 # Divine Office fills the chapters from ordinarium
 use FindBin qw($Bin);
 use lib "$Bin/..";
+use lib "$Bin/../DivinumOfficium";
+use TraditionalEnglish qw(convert_traditional_english);
 
 use DivinumOfficium::Directorium qw(check_coronatio);
 
@@ -956,6 +958,8 @@ sub LectionesTemporum {
     if (exists($w{"GradualeL$i"})) {
       $s .= "\n#" . translate_label('Graduale', $lang) . "\n";
       $s .= $w{"GradualeL$i"} . "\n_TABLECELLBREAK\n";
+      #JJD Fix first letter
+      $s =~ s/^v\. /V. /gm;
     }
     $s .= "#" . translate_label('Oratio', $lang) . "\n";
 
@@ -1020,12 +1024,22 @@ sub Credo {
 
 sub introitus : ScriptFunc {
   my $lang = shift;
-  return getitem('Introitus', $lang);
+  my $t = getitem('Introitus', $lang);
+  #JJD Fix first letter
+  $t =~ s/^v\. /V. /gm;
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub collect : ScriptFunc {
   my $lang = shift;
-  return oratio($lang, 'Oratio');
+  my $t = oratio($lang, 'Oratio');
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub lectio : ScriptFunc {
@@ -1043,6 +1057,13 @@ sub graduale : ScriptFunc {
   } elsif ($communerule =~ /Sequentia/i && exists($commune{Sequentia})) {
     my %c = columnsel($lang) ? %commune : %commune2;
     $t .= "_\n!!Sequentia\n" . $c{Sequentia};
+  }
+
+  #todo JJD replace v. with V.
+  #JJD Fix first letter
+  $t =~ s/^v\. /V. /gm;
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
   }
   return $t;
 }
@@ -1067,13 +1088,21 @@ sub evangelium : ScriptFunc {
 
 sub offertorium : ScriptFunc {
   my $lang = shift;
-  return getitem('Offertorium', $lang);
+  my $t = getitem('Offertorium', $lang);
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub secreta : ScriptFunc {
   my $lang = shift;
   my $t = oratio($lang, 'Secreta');
-  return "\n$t";
+  $t = "\n$t";
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub prefatio : ScriptFunc {
@@ -1203,7 +1232,11 @@ sub CheckLeoninePrayers { our $rule =~ /Post Missam/i; }
 
 sub communio : ScriptFunc {
   my $lang = shift;
-  return getitem('Communio', $lang);
+  my $t = getitem('Communio', $lang);
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub Flectamus {
@@ -1226,7 +1259,11 @@ sub postcommunio : ScriptFunc {
   my $str = oratio($lang, 'Postcommunio');
   if ($rule =~ /Super pop/i) { $str .= "_\n_\n" . getitem('Super populum', $lang); }
 #  if ($rule =~ /Post Missam/i) { $str .= "_\n_\n" . getitem('Post Missam', $lang); }
-  return $str;
+  my $t = $str;
+  if ($traditionenglish==1 && $lang eq 'English') {
+     $t = convert_traditional_english($t);
+  }
+  return $t;
 }
 
 sub itemissaest : ScriptFunc {

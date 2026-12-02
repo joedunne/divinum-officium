@@ -250,7 +250,7 @@ R. Save thy servants who put their trust in thee, O God.
 V. Send them help, O Lord, from thy holy place.
 R. And from Sion protect them.
 V. O Lord, hear my prayer.
-R. And let my cry come unto you.
+R. And let my cry come unto thee.
 $Dominus vobiscum
 _
 &nonbreakingspace
@@ -317,7 +317,7 @@ Amen.
 [ReginaCaeli]
 #Regina Caeli
 V. Queen of Heaven, rejoice, alleluia.
-R. For He whom you did merit to bear, alleluia.
+R. For He whom thou did merit to bear, alleluia.
 _
 &nonbreakingspace
 _
@@ -490,7 +490,7 @@ _
 &nonbreakingspace
 _
 $Oremus
-V. O Lord Jesus Christ, Who has said: Ask and ye shall receive; seek, and ye shall find; knock, and it shall be opened unto you: grant, we beseech Thee, to us who ask the grace of Thy most divine love, that we may love Thee with all our hearts, words and works, and never cease to praise Thee.
+V. O Lord Jesus Christ, Who has said: Ask and ye shall receive; seek, and ye shall find; knock, and it shall be opened unto thee: grant, we beseech Thee, to us who ask the grace of Thy most divine love, that we may love Thee with all our hearts, words and works, and never cease to praise Thee.
 Make us, O Lord, to have a continual fear and love of Thy holy Name; for Thou never ceasest to rule and govern those whom Thou doest solidly establish in Thy love. Who livest and reignest for ever and ever. * Amen.
 
 [LitanyOfTheBlessedVirgin]
@@ -570,6 +570,40 @@ _
 _
 $Oremus
 V. Grant, we beseech Thee, O Lord God, unto us Thy servants, that we may rejoice in continual health of mind and body; and, by the glorious intercession of Blessed Mary ever Virgin, may be delivered from present sadness, and enter into the joy of Thine eternal gladness. Through Christ our Lord. * Amen.
+_
+&nonbreakingspace
+_
+!Seasonal
+!Advent:
+V. The Angel of the Lord declared unto Mary;
+R. And she conceived of the Holy Ghost.
+_
+&nonbreakingspace
+_
+$Oremus
+V. Pour forth, we beseech Thee, O Lord, Thy grace into our hearts; that we, to whom the Incarnation of Christ Thy Son wast made known by the message of an angel, may, by His Passion and Cross, be brought to the glory His Resurrection. Through the same Christ our Lord. * Amen.
+_
+&nonbreakingspace
+_
+!Christmastide:
+V. After giving birth, O Virgin, thou remaindest a virgin.
+R. Mother of God, intercede for us.
+_
+&nonbreakingspace
+_
+$Oremus
+V. O GOD, by the fruitful virginity of Blessed Mary, Thou hast bestowed upon the human race the rewards of eternal salvation; grant,we beseech Thee, that we may feel the power of her intercession, through whom we have been made worthy to receive the Author of life, Thy Son. Who with Thee liveth and reigneth forever. * Amen.
+_
+&nonbreakingspace
+_
+!Eastertide:
+V. Rejoice and be glad, O Virgin Mary, alleluia.
+R. For the Lord is truly risen, alleluia.
+_
+&nonbreakingspace
+_
+$Oremus
+V. O God, Who by the Resurrection of Thy Son, our Lord Jesus Christ, granted joy to the whole world: grant we beg Thee, that through the intercession of the Virgin Mary, His Mother, we may lay hold of the joys of eternal life. Through the same Christ our Lord. * Amen.
 
 [LitanyOfStJoseph]
 #Litany of St. Joseph
@@ -1939,3 +1973,91 @@ _
 &nonbreakingspace
 _
 Grant, O Lord, to Thy Church assurance of freedom and immunity from harm; unto all nations give an ordered tranquillity; bring it to pass that from pole to pole the earth may resound with one cry: Praise to the divine Heart that wrought our salvation; to It be honour and glory for ever and ever.  Amen.
+
+[BVMAntiphons]
+#Antiphons
+/:sbi Pre-1968: 3 years | Post-1968: Partial:/
+r. O Holy Mary, Virgin of virgins, Mother and daughter of the King of kings! bestow upon us thy consolation, that through thee we may deserve the reward of the heavenly kingdom, and reign with the elect of God unto all eternity.
+_
+&nonbreakingspace
+_
+r. O Holy Mary, most compassionate of the compassionate, and holiest of all the holy, make intercession for us. Through thee, O Virgin, may He receive our prayers, Who, born for us of thee, reigneth above the skies; that so, of His loving kindness, our sins may be cleansed away.
+_
+&nonbreakingspace
+_
+r. O Glorious Mother of God, Mary, ever Virgin, who alone wast found worthy to bear the Lord of all, and though a virgin, to nurse the King of Angels; be graciously mindful of us, that we, being upheld by thy care, may deserve to attain to heavenly kingdoms.
+_
+&nonbreakingspace
+_
+r. O Holy Mother of God, who didst worthily deserve to conceive Him Whom the whole world cannot contain, cleanse away our sins by thy loving intercession, that we who have been redeemed, may through thee be able to ascend to the seat of perpetual glory, where, with Him, thy Son, thou reignest forever.
+_
+&nonbreakingspace
+_
+r. Holy Mary, be thou help to the helpless, a strength to the fearful, a comfort to the sorrowful; pray for the people, plead for the clergy, make intercession for all women vowed to God; may all feel thine assistance who keep thy holy remembrance.
+
+[Magníficat]
+#Magníficat
+/:sbi Pre-1968: 3 years; 5 years on Saturdays & feast of the Visitation:/
+r. My soul ++ doth magnify the Lord. And my spirit hath rejoiced in God, my Saviour. Because He hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed. Because He that is mighty, hath done great things to me; and holy is His Name. And His mercy is from generation unto generations, to them that fear Him.
+r. He hath shewed might in his arm: He hath scattered the proud in the conceit of their heart. He hath put down the mighty from their seat, and hath exalted the humble. He hath filled the hungry with good things; and the rich He hath sent empty away. He hath received Israël his servant, being mindful of his mercy: As He spoke to our fathers, to Abraham and to his seed forever.
+_
+&nonbreakingspace
+_
+&Gloria
+_
+&nonbreakingspace
+_
+r. O Holy and Immaculate Virginity, with what praises I shall extol thee, I know not: For, Him Whom the heavens couldst not contain thou hast borne in thy womb.
+_
+&nonbreakingspace
+_
+r. Thou abidest a virgin for ever.
+
+[AveMarisStella]
+#Ave Maris Stella
+r. Hail, O Star of the ocean,
+God's own Mother blest,
+ever sinless Virgin,
+gate of heav'nly rest.
+_
+&nonbreakingspace
+_
+Taking that sweet Ave,
+which from Gabriel came,
+peace confirm within us,
+changing Eve's name.
+_
+&nonbreakingspace
+_
+Break the sinners' fetters,
+make our blindness day,
+Chase all evils from us,
+for all blessings pray.
+_
+&nonbreakingspace
+_
+Show thyself a Mother,
+may the Word divine
+born for us thine Infant
+hear our prayers through thine.
+_
+&nonbreakingspace
+_
+Virgin all excelling,
+mildest of the mild,
+free from guilt preserve us
+meek and undefiled.
+_
+&nonbreakingspace
+_
+Keep our life all spotless,
+make our way secure
+till we find in Jesus,
+joy for evermore.
+_
+&nonbreakingspace
+_
+Praise to God the Father,
+honor to the Son,
+in the Holy Spirit,
+be the glory one. Amen.
